@@ -1,1 +1,1 @@
-Welcome to the LearnRuby wiki!
+I initially wanted to learn Ruby so I could make "Ruby on Rails" websites. Then, I thought more about it. I realized that maybe I could use Ruby to get back into programming in general. Maybe I could code a MUD in Ruby...? I never achieved either of those dreams, but I was a very interesting language to learn.
